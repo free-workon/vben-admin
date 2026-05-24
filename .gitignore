@@ -60,3 +60,7 @@ vite.config.ts.*
 skills-lock.json
 .atomcode
 datalog
+
+# Build artifacts
+.pnpm-store
+dist
